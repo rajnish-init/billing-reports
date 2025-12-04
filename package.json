@@ -1,16 +1,23 @@
 {
   "name": "billing-reports",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "GCP BigQuery billing reports with flexible date/time configuration",
+  "main": "billingReports.js",
   "scripts": {
+    "start": "node test.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "gcp",
+    "bigquery",
+    "billing",
+    "cost-analysis"
+  ],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@google-cloud/bigquery": "^8.1.1"
+    "@google-cloud/bigquery": "^8.1.1",
+    "dotenv": "^16.4.5"
   }
 }
